@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L2K LIVE TOP UP STORE</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Global Styles */
+body{margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#0a0a0a,#1a1a1a);color:#fff;text-align:center;scroll-behavior:smooth;}
+header{padding:20px;background:#000;font-size:26px;font-weight:700;letter-spacing:1px;box-shadow:0 0 15px #00ffff;position:sticky;top:0;z-index:100;}
+h2.section-title{margin:30px 0 10px;font-size:24px;color:#00eaff;text-shadow:0 0 10px #00eaff;}
+.packs{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;max-width:1200px;margin:auto;padding:10px;}
+.pack{background:#1e1e1e;border-radius:15px;padding:20px;width:180px;transition:transform 0.3s,box-shadow 0.3s;position:relative;}
+.pack::before{content:"💎";font-size:24px;position:absolute;top:-10px;left:calc(50% - 12px);}
+.pack:hover{transform:scale(1.1);box-shadow:0 0 25px #00ffff;}
+.pack h3{font-size:18px;margin-bottom:6px;color:#00eaff;}
+.pack p{font-size:16px;margin:4px 0;color:#ddd;}
+.btn{display:inline-block;margin-top:10px;padding:10px 16px;background:#00eaff;color:#000;border-radius:8px;font-weight:700;cursor:pointer;transition:0.3s;text-decoration:none;}
+.btn:hover{background:#00d4ff;transform:scale(1.05);}
+#cartItems{margin:15px auto;max-width:600px;text-align:left;background:rgba(255,255,255,0.05);padding:15px;border-radius:12px;box-shadow:0 0 20px #00ffff;}
+footer{margin-top:40px;padding:15px;background:#000;font-size:14px;color:#aaa;box-shadow:0 -5px 20px #00ffff;}
+
+/* Hero Section */
+.hero{position:relative;height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;overflow:hidden;background:#000;}
+.hero .overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.6);z-index:1;}
+.hero .poster{position:absolute;top:0;left:50%;transform:translateX(-50%);width:100%;height:100%;object-fit:cover;z-index:0;}
+.hero h1{position:relative;font-size:48px;color:#00eaff;text-shadow:2px 2px 15px #00ffff;z-index:2;margin-bottom:15px;}
+.hero p{position:relative;font-size:20px;color:#fff;text-shadow:1px 1px 10px #000;z-index:2;margin-bottom:30px;}
+.hero .btn-cta{position:relative;padding:20px 50px;font-size:22px;font-weight:bold;color:#000;background:linear-gradient(90deg,#00ffff,#00ffcc);border-radius:80px;box-shadow:0 0 30px #00ffcc;text-decoration:none;z-index:2;transition:0.3s;}
+.hero .btn-cta:hover{transform:scale(1.08);box-shadow:0 0 60px #00ffff;}
+.diamond{position:absolute;width:20px;height:20px;background:linear-gradient(45deg,#00ffff,#00ffcc);clip-path: polygon(50% 0%,100% 50%,50% 100%,0% 50%);animation:floatDiamond linear infinite;opacity:0.7;}
+@keyframes floatDiamond{0%{transform:translateY(100vh) rotate(0deg);}100%{transform:translateY(-100vh) rotate(360deg);}}
+@media(max-width:768px){.pack{width:140px;}.hero h1{font-size:36px;}.hero p{font-size:16px;}.hero .btn-cta{padding:15px 40px;font-size:18px;}}
+</style>
+</head>
+<body>
+
+<header>💎 L2K LIVE TOP UP STORE 🇱🇰</header>
+
+<!-- Hero Poster Section -->
+<div class="hero">
+  <div class="overlay"></div>
+  <img src="diamond-poster.jpg" alt="Diamond Banner" class="poster">
+  <h1>💎 L2K LIVE TOP UP STORE 💎</h1>
+  <p>100% Safe & Trusted | Fast Top Up | Fair Prices | Friendly Support</p>
+  <a href="#cartItems" class="btn-cta">💥 Top Up දැන්ම කරන්න 💥</a>
+  <div class="diamond" style="top:70%; left:10%; animation-duration:25s;"></div>
+  <div class="diamond" style="top:85%; left:30%; animation-duration:18s;"></div>
+  <div class="diamond" style="top:75%; left:50%; animation-duration:22s;"></div>
+  <div class="diamond" style="top:80%; left:70%; animation-duration:20s;"></div>
+  <div class="diamond" style="top:90%; left:90%; animation-duration:28s;"></div>
+</div>
+
+<!-- Diamond Packs -->
+<h2 class="section-title">✨ Diamond Packs</h2>
+<div class="packs">
+  <div class="pack"><h3>25 Diamonds</h3><p>LKR 80</p><div class="btn" onclick="addToCart('25 Diamonds',80)">Add to Cart</div></div>
+  <div class="pack"><h3>50 Diamonds</h3><p>LKR 150</p><div class="btn" onclick="addToCart('50 Diamonds',150)">Add to Cart</div></div>
+  <div class="pack"><h3>100 Diamonds</h3><p>LKR 290</p><div class="btn" onclick="addToCart('100 Diamonds',290)">Add to Cart</div></div>
+  <div class="pack"><h3>200 Diamonds</h3><p>LKR 590</p><div class="btn" onclick="addToCart('200 Diamonds',590)">Add to Cart</div></div>
+  <div class="pack"><h3>310 Diamonds</h3><p>LKR 890</p><div class="btn" onclick="addToCart('310 Diamonds',890)">Add to Cart</div></div>
+  <div class="pack"><h3>520 Diamonds</h3><p>LKR 1490</p><div class="btn" onclick="addToCart('520 Diamonds',1490)">Add to Cart</div></div>
+</div>
+
+<!-- Membership Packs -->
+<h2 class="section-title">🔥 Membership Packs</h2>
+<div class="packs">
+  <div class="pack"><h3>Weekly Lite</h3><p>LKR 130</p><div class="btn" onclick="addToCart('Weekly Lite',130)">Add to Cart</div></div>
+  <div class="pack"><h3>Weekly</h3><p>LKR 510</p><div class="btn" onclick="addToCart('Weekly',510)">Add to Cart</div></div>
+  <div class="pack"><h3>Monthly</h3><p>LKR 2550</p><div class="btn" onclick="addToCart('Monthly',2550)">Add to Cart</div></div>
+  <div class="pack"><h3>VIP</h3><p>LKR 3060</p><div class="btn" onclick="addToCart('VIP',3060)">Add to Cart</div></div>
+  <div class="pack"><h3>SVIP</h3><p>LKR 4590</p><div class="btn" onclick="addToCart('SVIP',4590)">Add to Cart</div></div>
+</div>
+
+<!-- Cart Section -->
+<h2 class="section-title">🛒 Your Cart</h2>
+<div id="cartItems">No items added yet.</div>
+<div style="margin:20px;"><button class="btn" onclick="checkout()">Checkout via WhatsApp</button></div>
+
+<footer>© 2026 L2K LIVE TOP UP STORE | Fast, Easy & Secure</footer>
+
+<script>
+let cart=[];
+function addToCart(name,price){cart.push({name,price});renderCart();}
+function renderCart(){const c=document.getElementById('cartItems');if(cart.length===0){c.innerHTML="No items added yet.";return;}let html='<ul style="list-style:none;padding:0;">';let total=0;cart.forEach((item,idx)=>{html+=`<li>${item.name} — LKR ${item.price} <span style="cursor:pointer;color:#f55;" onclick="removeItem(${idx})">✖</span></li>`;total+=item.price;});html+='</ul><p><strong>Total: LKR '+total+'</strong></p>';c.innerHTML=html;}
+function removeItem(idx){cart.splice(idx,1);renderCart();}
+function checkout(){if(cart.length===0){alert("Please add items first!");return;}let msg="L2K LIVE TOP UP Order:%0A";cart.forEach(i=>msg+=`• ${i.name} — LKR ${i.price}%0A`);msg+=`%0ATotal: LKR ${cart.reduce((a,b)=>a+b.price,0)}`;window.open(`https://wa.me/?text=${msg}`,"_blank");}
+</script>
+
+</body>
+</html>
